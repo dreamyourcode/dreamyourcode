@@ -1,116 +1,108 @@
 
-<div align="center">
+<h1 align="center">Hi 👋, I'm Roshani</h1>
 
-# Hey there! 👋 I'm Roshani 🦋
+<h3 align="center">Software Developer | Full Stack Developer</h3>
 
-### Software Developer | Full Stack & Mobile App Developer
-
-*Turning ideas into reality, one line of code at a time.*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Web+Applications;Exploring+Full+Stack+Development;Learning+DSA+with+Python;Always+Learning+%26+Growing" />
-
-</div>
+<p align="center">
+  Computer Science Graduate passionate about building web applications,
+  mobile applications, and solving real-world problems through technology.
+</p>
 
 ---
 
-## ✨ About Me
+### 👩‍💻 About Me
 
-Hello! I'm **Roshani**, a Computer Science graduate who loves creating applications and exploring new technologies.
-
-- 💻 Interested in Full Stack & Mobile App Development.
-- ⚛️ Building user interfaces with React.js and Next.js.
-- 📱 Developing mobile applications using Flutter and Dart.
-- 🔧 Exploring Node.js, Express.js and REST APIs.
-- 🧠 Practicing Data Structures & Algorithms with Python.
-- 🚀 Passionate about learning, problem-solving and building real-world projects.
-- 📍 Based in Mumbai, India.
+- 🎓 B.Sc. Computer Science Graduate (2025)
+- 💻 Interested in Full Stack Development and Mobile App Development
+- 🌱 Currently improving my skills in JavaScript, Python and Data Structures & Algorithms
+- 🚀 Interested in building scalable and user-friendly applications
+- 📍 Based in Mumbai, India
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### 🛠️ Technical Skills
 
-### Frontend Development
+**Frontend Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
 </p>
 
-### Backend Development
+**Backend Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### Mobile App Development
+**Mobile App Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,dart" />
 </p>
 
-### Programming Languages
+**Programming Languages**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp" />
 </p>
 
-### Database & Cloud
+**Databases & Services**
+
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
 </p>
 
-### Development Tools
+**Tools & Platforms**
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 </p>
 
 ---
 
-## 💡 What I Work On
+### 💡 Development Expertise
 
-| Area | Skills |
-|---|---|
-| Frontend | React.js, Next.js, JavaScript, TypeScript |
-| Backend | Node.js, Express.js, REST APIs |
-| Mobile | Flutter, Dart, Provider |
-| Database | MongoDB, MySQL, Firebase |
-| Tools | Git, GitHub, Postman, VS Code |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dreamyourcode&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dreamyourcode&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
+- Responsive Web Development
+- React.js & Next.js Development
+- Flutter Mobile App Development
+- REST API Integration
+- State Management using Provider
+- Database Integration
+- Git & GitHub
 
 ---
 
-## 🤝 Let's Connect
+### 🔗 Connect With Me
 
-<div align="center">
+<p align="left">
+  <a href="https://www.linkedin.com/in/roshani-pandey-45731b33a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+  <a href="https://leetcode.com/u/Roshani_cs/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<a href="YOUR_LEETCODE_URL">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-
-</div>
+  <a href="https://www.hackerrank.com/profile/roshanics2004" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
+### 📊 GitHub Statistics
 
-### 🦋 A little progress every day adds up to big results.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default&hide_border=true" />
+</p>
 
-*Keep Coding. Keep Creating. Keep Growing.*
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default&hide_border=true" />
+</p>
 
-**Thanks for visiting my profile! 💙**
+---
 
-</div>
+<p align="center">
+  <i>Always learning, building and improving. 🦋</i>
+</p>
